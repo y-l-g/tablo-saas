@@ -49,7 +49,7 @@ http = "1"
 tablo = { git = "https://github.com/y-l-g/tablo.git", rev = "4e9fb70ddbda8bd4b81a2e0503dc199059d5196b", features = ["testing"] }
 
 [build-dependencies]
-tablo-build = { git = "https://github.com/y-l-g/tablo.git", rev = "4e9fb70ddbda8bd4b81a2e0503dc199059d5196b" }
+tablo-build = { git = "https://github.com/y-l-g/tablo.git", rev = "007bfdd7f0848cdb9daec32f0dd8cdac4a08498e" }
 topcoat = { version = "0.12", features = ["icon-iconify"] }
 
 [lints.rust]
