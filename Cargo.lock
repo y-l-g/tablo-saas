@@ -4194,7 +4194,7 @@ dependencies = [
 [[package]]
 name = "tablo-build"
 version = "0.11.1"
-source = "git+https://github.com/y-l-g/tablo.git?rev=4e9fb70ddbda8bd4b81a2e0503dc199059d5196b#4e9fb70ddbda8bd4b81a2e0503dc199059d5196b"
+source = "git+https://github.com/y-l-g/tablo.git?rev=007bfdd7f0848cdb9daec32f0dd8cdac4a08498e#007bfdd7f0848cdb9daec32f0dd8cdac4a08498e"
 dependencies = [
  "topcoat",
 ]
